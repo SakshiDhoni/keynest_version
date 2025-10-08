@@ -6,8 +6,6 @@
 .DS_Store
 .env 
 backend/.env
-serviceAccountKey.json
-backend/serviceAccountKey.json
 .atom/
 .buildlog/
 .history
